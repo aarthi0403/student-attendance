@@ -1,5 +1,12 @@
 # React + Vite
 
+## Local development
+
+1. Start the backend first. In `..\Backend`, copy `.env.example` to `.env`, set the MongoDB URI and strong JWT/admin credentials, then run `npm run dev`. The default `CORS_ORIGIN=http://localhost:5173` allows this frontend's Vite development origin.
+2. In this folder, copy `.env.example` to `.env` and run `npm run dev`. `VITE_API_URL` should point to the backend API (default: `http://localhost:5000/api`).
+
+For deployment, set `VITE_API_URL` to the deployed API base URL and set the backend's `CORS_ORIGIN` to the frontend origin. Multiple allowed origins can be comma-separated. Restart the relevant server after changing environment variables.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
